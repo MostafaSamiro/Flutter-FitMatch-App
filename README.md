@@ -118,6 +118,6 @@ Explore the NetflixClone app with these screenshots:
 
 ## 🎥 Demo Video
 
-Watch the FitMatch demo: [Click here to view]([https://drive.google.com/your-shareable-link](https://drive.google.com/drive/folders/1LcX6H0_JV9Q_467LOObFJ5bmSBW5N_5s?usp=sharing))
+Watch the FitMatch demo: [Click here to view](https://drive.google.com/file/d/1nsWdMJdIatUpzBFvM3TVGW83AxitRnNW/view?usp=drive_link)
 
 
