@@ -105,3 +105,19 @@ Platform: Android (Google Play) , Ios (App Store)
 Availability: Live on Google Play
 
 ⚠️ Due to intellectual property rights and privacy, the full code cannot be shared publicly. Screenshots and the live app demonstrate the complete functionality.
+
+## 📸 Screenshots
+
+Explore the NetflixClone app with these screenshots:
+
+![Screenshot 1](1.jpg)
+![Screenshot 2](2.jpg)
+![Screenshot 3](3.jpg)
+![Screenshot 4](4.jpg)
+![Screenshot 5](5.jpg)
+
+## 🎥 Demo Video
+
+Watch the FitMatch demo: [Click here to view]([https://drive.google.com/your-shareable-link](https://drive.google.com/drive/folders/1LcX6H0_JV9Q_467LOObFJ5bmSBW5N_5s?usp=sharing))
+
+
